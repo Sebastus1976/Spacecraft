@@ -44,7 +44,7 @@ Chaque disquette existe en deux formats :
      1. Choisir le .sd dans le SDDRIVE, allumer, entrer dans le BASIC.
      2. Taper sur une seule ligne, puis ENTREE :
 
-          POKE &HE7E7,&HD4 : POKE &H6081,&HD4 : EXEC &HE025
+          POKE &HE7E7,&HD4 : POKE &H6081,&HD4 : EXEC &HE007
 
      3. Lancer ensuite la demo depuis le SDDRIVE, comme sur le TO8.
     A refaire apres chaque allumage.
